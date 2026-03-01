@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            profileid
+        </title>
+        <style>
+            body{
+                background-color:#f0f2f5;
+                display: flex;
+                justify-content: center;
+                align-items:center;
+                height: 100vh;
+            }
+
+            .layout{
+                background-color:white;
+                width:300px;
+                padding: 20px;
+                border-radius:10px;
+                text-align: center;
+                box-shadow:0 10px 25px rgba(0,0,0,0.1);
+            }
+
+            .mssg{
+                background-color:rgba(195, 194, 194, 0.815);
+                border-radius:5px;
+                border:none;
+                padding: 6px 15px;
+                transition: 0.3s ease;
+            }
+
+            .follow{
+                background-color:rgba(255, 205, 6, 0.815);
+                border-radius:5px;
+                border:none;
+                padding: 6px 15px;
+                transition: 0.3s ease;
+            }
+
+
+            .avatar{
+                border-radius:50%;
+                width:100px;
+                transition: 0.3s ease;
+                margin-bottom: 10px;
+            }
+
+            .avatar:hover{
+                box-shadow:0 5px 10px rgba(0,0,0,0.3);
+                transform: scale(1.05);
+            }
+
+            .follow:hover{
+                box-shadow:0 5px 10px rgba(0,0,0,0.3);
+                transform: scale(1.05);
+            }
+
+            .mssg:hover{
+                box-shadow:0 8px 15px rgba(0,0,0,0.3);
+                transform: scale(1.05);
+            }
+
+            .mssg:active{
+                box-shadow:0 0 0px 0px rgba(0,0,0,0);
+                transform:scale(0.9);
+            }
+
+            .follow:active{
+                box-shadow:0 0 0px 0px rgba(0,0,0,0);
+                transform:scale(0.9);
+            }
+
+            .avatar:active{
+                width:fit-content;
+            }
+
+            .role{
+                color:rgb(112, 111, 111);
+            }
+
+            .bio{
+                font-size: 14px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="layout">
+            <img src="me.jpeg" alt="empty" class="avatar">
+            <h3>SONAR</h3>
+            <p class="role">Webdeveloper</p>
+            <p class="bio">passionate about coding and building</p>
+            <div>
+                <button class="follow">Follow</button>
+                <button class="mssg">Message</button>
+            </div>
+        </div>
+    </body>
+</html>
